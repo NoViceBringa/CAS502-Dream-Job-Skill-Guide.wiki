@@ -6,6 +6,6 @@ For user A, our project will allow them to input two job titles, ‘current’ a
 
 For user B, our project will allow them to first select their current job title and then generates five related job titles. These suggested titles will be based on how closely related the high importance skills are between the chosen job title and the recommended job titles.
 
-Please see [User_Documentation](https://github.com/NoViceBringa/CAS502-Dream-Job-Skill-Guide/wiki/User-Documentation) and [Installation Instructions](https://github.com/NoViceBringa/CAS502-Dream-Job-Skill-Guide/wiki/Installation-Instructions) pages for additional information.
+Please see [User Documentation](https://github.com/NoViceBringa/CAS502-Dream-Job-Skill-Guide/wiki/User-Documentation) and [Installation Instructions](https://github.com/NoViceBringa/CAS502-Dream-Job-Skill-Guide/wiki/Installation-Instructions) pages for additional information.
 
 
