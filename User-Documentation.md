@@ -30,3 +30,10 @@ There is also a script from the original project that this project forked from. 
 To run this, run `skills.py` in your Terminal. It will ask for a skill ID input, which is basically the "Element ID" in the the Skills.xlsx file mentioned above. Use Skills.xlsx to browse the list of Skills (Element Name) and Skills ID (Element ID).
 
 The program will then print the first 10 skills most often used with the entered skill and 5 job types in which both skills are used. 
+
+-----
+
+Other scripts in the repository for reference:
+- usera_feature_v1.py: This is the underlying script for the User A (yes / know dream job) path. 
+- userb_feature_v2.py: This is the underlying script for the User B (no / does not know dream job) path.
+- userb_test_jobs_graph.py: This is the set of unit tests built for the User B path. 
