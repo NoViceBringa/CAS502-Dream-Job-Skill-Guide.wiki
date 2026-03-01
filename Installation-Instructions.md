@@ -13,3 +13,4 @@ Documentation on each package in the requirements.txt file can be found here:
 - [pandas](https://pandas.pydata.org/docs/getting_started/install.html)
 - [networkx](https://networkx.org/documentation/stable/install.html)
 - [matplotlib](https://matplotlib.org/stable/install/index.html)
+- [numpy](https://numpy.org/install/)
