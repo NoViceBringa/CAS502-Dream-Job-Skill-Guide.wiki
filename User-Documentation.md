@@ -1,9 +1,6 @@
-**Disclaimer: This project is not yet complete. This user documentation is written with our planned structure in mind, and it may refer to sections that are not yet pushed to the main branch. The instructions may be updated after we finalize the scripts for all our features.**
-
-
 This project is intended to help someone explore what it might take to get to their Dream Job, hence it is named the Dream Job Skill Guide. 
 
-The user should start by running the `start_here.py` script in Terminal. You will be prompted with a yes/no question: Do you know your Dream Job? 
+The user should start by running the `start_here.py` script in Terminal. It takes about a minute to run, then you will be prompted with a yes/no question: Do you know your Dream Job? 
 
 From here on, the script will route you through 2 different options based on your response:
 
